@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/modern-business-1", "destination": "/business-corporate-websites/modern-business-1/index.html" },
+    { "source": "/modern-business-2", "destination": "/business-corporate-websites/modern-business-2/index.html" }
+  ]
+}
